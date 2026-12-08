@@ -8,6 +8,8 @@ I am a PhD candidate in the Department of Electrical and Computer Engineering at
 
 ## News
 
+- **December 2026:** Our paper *"PRISMA: Multivariate Anomaly Detection and Root-Cause Diagnosis for Open RAN"* was accepted to the IEEE International Conference on Computer Communications (INFOCOM) 2027.
+  
 - **August 2026:** Filed a U.S. patent with AT&T Labs.
   
 - **Summer 2026:** Joining AT&T Labs (Bedminster, New Jersey) as a Research Intern.
