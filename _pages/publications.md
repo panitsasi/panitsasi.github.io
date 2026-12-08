@@ -8,6 +8,10 @@ Please find my full publication list at [my Google Scholar profile](https://scho
 
 ## Selected Publications:
 
+* **I. Panitsas**, P. Gajjar, E. Ojo, L. Tassiulas, V. K. Shah,  
+  "PRISMA: Multivariate Anomaly Detection and Root-Cause Diagnosis for Open RAN,"  
+  *IEEE Conference on Computer Communications (INFOCOM)*, 2027. [pdf](/files/PRISMA__Multivariate_Anomaly_Detection_and_Root_Cause_Diagnosis_for_Open_RAN.pdf)
+
 * A. Feng, A. Varvarigos, **I. Panitsas**, D. Fernandez, J. Wei, Y. Guo, J. Chen, A. Maatouk, L. Tassiulas, R. Ying,  
   “TelecomTS: A Multi-Modal Observability Dataset for Time Series and Language Analysis,”  
   *International Conference on Machine Learning (ICML)*, 2026. [pdf](/files/TelecomTS_A_Multi_Modal_Observability_Dataset_for_Time_Series_and_Language_Analysis.pdf)
