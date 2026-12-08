@@ -8,7 +8,7 @@ Please find my full publication list at [my Google Scholar profile](https://scho
 
 ## Selected Publications:
 
-* **I. Panitsas**, P. Gajjar, E. Ojo, L. Tassiulas, V. K. Shah,  
+* **I. Panitsas**, P. Gajjar, E. Ojo, V. K. Shah, L. Tassiulas,  
   "PRISMA: Multivariate Anomaly Detection and Root-Cause Diagnosis for Open RAN,"  
   *IEEE Conference on Computer Communications (INFOCOM)*, 2027. [pdf](/files/PRISMA__Multivariate_Anomaly_Detection_and_Root_Cause_Diagnosis_for_Open_RAN.pdf)
 
